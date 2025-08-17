@@ -6,7 +6,7 @@ def caixa():
     notacinco = 0
     notaum = 0
 
-    valor =int(input("Quantos reais vocÊ deseja sacar?"))
+    valor =int(input("Quantos reais você deseja sacar? "))
 
     if valor < 10:
         print("Valor abaixo do mínimo!")
